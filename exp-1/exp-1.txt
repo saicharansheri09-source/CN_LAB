@@ -1,0 +1,209 @@
+Microsoft Windows [Version 10.0.26300.10253]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\sai charan\OneDrive\Documents\Desktop\CN LAB\exp-1>ipconfig
+
+Windows IP Configuration
+
+
+Ethernet adapter vEthernet (WSL (Hyper-V firewall)):
+
+   Connection-specific DNS Suffix  . :
+   Link-local IPv6 Address . . . . . : fe80::8106:4777:cfb0:57ac%58
+   IPv4 Address. . . . . . . . . . . : 192.168.192.1
+   Subnet Mask . . . . . . . . . . . : 255.255.240.0
+   Default Gateway . . . . . . . . . :
+
+Ethernet adapter Ethernet:
+
+   Connection-specific DNS Suffix  . :
+   Link-local IPv6 Address . . . . . : fe80::18b6:15c6:31d1:5d67%9
+   IPv4 Address. . . . . . . . . . . : 172.19.55.165
+   Subnet Mask . . . . . . . . . . . : 255.255.192.0
+   Default Gateway . . . . . . . . . : 172.19.0.1
+
+Unknown adapter McAfee VPN:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi 3:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+C:\Users\sai charan\OneDrive\Documents\Desktop\CN LAB\exp-1>ipconfig /all
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : LAPTOP-QB74N14S
+   Primary Dns Suffix  . . . . . . . :
+   Node Type . . . . . . . . . . . . : Mixed
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Ethernet adapter vEthernet (WSL (Hyper-V firewall)):
+
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Hyper-V Virtual Ethernet Adapter
+   Physical Address. . . . . . . . . : 00-15-5D-63-15-4E
+   DHCP Enabled. . . . . . . . . . . : No
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::8106:4777:cfb0:57ac%58(Preferred)
+   IPv4 Address. . . . . . . . . . . : 192.168.192.1(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.240.0
+   Default Gateway . . . . . . . . . :
+   DHCPv6 IAID . . . . . . . . . . . : 973083997
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-2F-EA-C4-3F-F8-ED-FC-DF-EF-EA
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Ethernet adapter Ethernet:
+
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek Gaming GbE Family Controller
+   Physical Address. . . . . . . . . : F8-ED-FC-DF-EF-EA
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::18b6:15c6:31d1:5d67%9(Preferred)
+   IPv4 Address. . . . . . . . . . . : 172.19.55.165(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.192.0
+   Lease Obtained. . . . . . . . . . : 19 December 2026 09:53:11
+   Lease Expires . . . . . . . . . . : 19 December 2026 10:38:15
+   Default Gateway . . . . . . . . . : 172.19.0.1
+   DHCP Server . . . . . . . . . . . : 172.19.0.1
+   DHCPv6 IAID . . . . . . . . . . . : 133754364
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-2F-EA-C4-3F-F8-ED-FC-DF-EF-EA
+   DNS Servers . . . . . . . . . . . : 8.8.8.8
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Unknown adapter McAfee VPN:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : TAP-Windows Adapter V9
+   Physical Address. . . . . . . . . : 00-FF-F9-DA-BA-07
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek 8852BE-VT Wireless LAN WiFi 6 PCI-E NIC #2
+   Physical Address. . . . . . . . . : 56-BB-B5-45-3E-4C
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi 3:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek 8852BE-VT Wireless LAN WiFi 6 PCI-E NIC #3
+   Physical Address. . . . . . . . . : 52-BB-B5-45-3E-4C
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek 8852BE-VT Wireless LAN WiFi 6 PCI-E NIC
+   Physical Address. . . . . . . . . : 50-BB-B5-45-3E-4C
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+C:\Users\sai charan\OneDrive\Documents\Desktop\CN LAB\exp-1>ping 127.0.0.1
+
+Pinging 127.0.0.1 with 32 bytes of data:
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+
+Ping statistics for 127.0.0.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+C:\Users\sai charan\OneDrive\Documents\Desktop\CN LAB\exp-1>ping 192.168.1.1
+
+Pinging 192.168.1.1 with 32 bytes of data:
+Request timed out.
+Request timed out.
+Request timed out.
+Request timed out.
+
+Ping statistics for 192.168.1.1:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss),
+
+C:\Users\sai charan\OneDrive\Documents\Desktop\CN LAB\exp-1>ping 8.8.8.8
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Reply from 8.8.8.8: bytes=32 time=21ms TTL=115
+Reply from 8.8.8.8: bytes=32 time=21ms TTL=115
+Reply from 8.8.8.8: bytes=32 time=21ms TTL=115
+Reply from 8.8.8.8: bytes=32 time=21ms TTL=115
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 21ms, Maximum = 21ms, Average = 21ms
+
+C:\Users\sai charan\OneDrive\Documents\Desktop\CN LAB\exp-1>nsloolup google.com
+'nsloolup' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Users\sai charan\OneDrive\Documents\Desktop\CN LAB\exp-1>nslookup google.com
+Server:  dns.google
+Address:  8.8.8.8
+
+Non-authoritative answer:
+Name:    google.com
+Addresses:  2404:6800:4000:101f::8b
+          2404:6800:4000:101f::66
+          2404:6800:4000:101f::64
+          2404:6800:4000:101f::71
+          192.178.174.138
+          192.178.174.100
+          192.178.174.139
+          192.178.174.113
+          192.178.174.101
+          192.178.174.102
+
+
+C:\Users\sai charan\OneDrive\Documents\Desktop\CN LAB\exp-1>tracert google.com
+
+Tracing route to google.com [192.178.174.139]
+over a maximum of 30 hops:
+
+  1    <1 ms    <1 ms    <1 ms  172.19.0.1
+  2     2 ms     3 ms     3 ms  static-14-192-0-209.ctrls.in [14.192.0.209]
+  3     2 ms     2 ms     3 ms  198.18.54.12
+  4     3 ms     2 ms     2 ms  10.127.45.36
+  5     *        *        *     Request timed out.
+  6    20 ms    20 ms    19 ms  198.18.161.93
+  7    51 ms    39 ms    45 ms  198.19.76.6
+  8     *       23 ms    22 ms  142.250.174.44
+  9    25 ms    25 ms    25 ms  lcbomo-in-f139.1e100.net [192.178.174.139]
+
+Trace complete.
+
+C:\Users\sai charan\OneDrive\Documents\Desktop\CN LAB\exp-1>getmac
+
+Physical Address    Transport Name                                          
+=================== ==========================================================
+00-FF-F9-DA-BA-07   Media disconnected                                      
+50-BB-B5-45-3E-4C   Media disconnected                                      
+F8-ED-FC-DF-EF-EA   \Device\Tcpip_{30A704BD-FEC4-4BCF-80BA-A801402BF540}    
+
+C:\Users\sai charan\OneDrive\Documents\Desktop\CN LAB\exp-1>
